@@ -1,0 +1,1100 @@
+[
+ {
+  "id": 1,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "doubleclick.net",
+    "googlesyndication.com",
+    "googleadservices.com",
+    "adservice.google.com",
+    "2mdn.net",
+    "googletagservices.com",
+    "pagead2.googlesyndication.com",
+    "adnxs.com",
+    "adnxs-simple.com",
+    "adsrvr.org",
+    "advertising.com",
+    "adtechus.com",
+    "adtech.de",
+    "taboola.com",
+    "taboolasyndication.com",
+    "outbrain.com",
+    "outbrainimg.com",
+    "criteo.com",
+    "criteo.net",
+    "rubiconproject.com",
+    "pubmatic.com",
+    "openx.net",
+    "openx.com",
+    "casalemedia.com",
+    "indexww.com",
+    "smartadserver.com",
+    "moatads.com",
+    "moatpixel.com",
+    "amazon-adsystem.com",
+    "adform.net",
+    "adformdsp.net",
+    "mgid.com",
+    "revcontent.com",
+    "popads.net",
+    "popcash.net",
+    "propellerads.com",
+    "onclickads.net",
+    "exoclick.com",
+    "exosrv.com",
+    "exdynsrv.com",
+    "juicyads.com",
+    "trafficjunky.net",
+    "trafficjunky.com",
+    "adsterra.com",
+    "hilltopads.net",
+    "clickadu.com",
+    "adcash.com",
+    "a-ads.com",
+    "bidvertiser.com",
+    "adskeeper.com",
+    "ad-maven.com",
+    "admaven.com",
+    "yieldmo.com",
+    "33across.com",
+    "sharethrough.com",
+    "teads.tv",
+    "teads.com",
+    "adblade.com",
+    "zedo.com",
+    "undertone.com",
+    "media.net",
+    "adsafeprotected.com",
+    "doubleverify.com",
+    "serving-sys.com",
+    "sizmek.com",
+    "flashtalking.com",
+    "innovid.com",
+    "tubemogul.com",
+    "bidswitch.net",
+    "contextweb.com",
+    "lijit.com",
+    "sovrn.com",
+    "sovrn.co",
+    "triplelift.com",
+    "gumgum.com",
+    "conversantmedia.com",
+    "valueclick.com",
+    "tribalfusion.com",
+    "advertising.amazon.com",
+    "yieldlab.net",
+    "improvedigital.com",
+    "rhythmone.com",
+    "spotxchange.com",
+    "spotx.tv",
+    "springserve.com",
+    "freewheel.tv",
+    "fwmrm.net",
+    "adition.com",
+    "adscale.de",
+    "adspirit.de",
+    "emxdgt.com",
+    "bidr.io",
+    "rlcdn.com",
+    "mathtag.com",
+    "turn.com",
+    "demdex.net",
+    "everesttech.net",
+    "krxd.net",
+    "bluekai.com",
+    "quantserve.com",
+    "quantcount.com",
+    "scorecardresearch.com",
+    "imrworldwide.com",
+    "chartbeat.net",
+    "chartbeat.com",
+    "ml314.com",
+    "agkn.com",
+    "adgrx.com",
+    "adsymptotic.com",
+    "adhigh.net",
+    "admixer.net",
+    "adriver.ru",
+    "adtelligent.com",
+    "adingo.jp",
+    "adk2.com",
+    "betweendigital.com",
+    "bidtheatre.com",
+    "cpmstar.com",
+    "ero-advertising.com",
+    "eroadvertising.com",
+    "etargetnet.com",
+    "exponential.com",
+    "gwallet.com",
+    "inmobi.com",
+    "inner-active.mobi",
+    "intergient.com",
+    "kargo.com",
+    "kixer.com",
+    "lkqd.net",
+    "loopme.me",
+    "mediamath.com",
+    "medianet.com",
+    "nativeroll.tv",
+    "nexage.com",
+    "nrich.ai",
+    "onetag-sys.com",
+    "opera-ads.com",
+    "polarmobile.com",
+    "revjet.com",
+    "richaudience.com",
+    "rtbhouse.com",
+    "rfihub.com",
+    "scaleads.com",
+    "seedtag.com",
+    "sitescout.com",
+    "smaato.net",
+    "smartclip.net",
+    "sonobi.com",
+    "stackadapt.com",
+    "synacor.com",
+    "tapad.com",
+    "tapjoy.com",
+    "tremorhub.com",
+    "trafficfactory.biz",
+    "trafmag.com",
+    "tynt.com",
+    "unrulymedia.com",
+    "viafoura.net",
+    "vidoomy.com",
+    "yandexadexchange.net",
+    "zemanta.com",
+    "zeropark.com",
+    "ziffdavis.com",
+    "adsco.re",
+    "adspyglass.com",
+    "adxpansion.com",
+    "bannerflow.com",
+    "bidvol.com",
+    "bmcdn1.com",
+    "clickaine.com",
+    "clicksor.com",
+    "clickbooth.com",
+    "cobalten.com",
+    "directrev.com",
+    "dpmsrv.com",
+    "ezoic.net",
+    "ezodn.com",
+    "foxnetworks.com",
+    "go.affec.tv",
+    "gadsme.com",
+    "hubspotadservices.com",
+    "ib.adnxs.com",
+    "kuno.com",
+    "liadm.com",
+    "liveintent.com",
+    "lockerdome.com",
+    "mookie1.com",
+    "mxptint.net",
+    "myvisualiq.net",
+    "nativendo.de",
+    "newscgp.com",
+    "onaudience.com",
+    "openx.org",
+    "outbrain-ads.com",
+    "pixfuture.net",
+    "popunderjs.com",
+    "pop-ads.com",
+    "pubmine.com",
+    "pubnation.com",
+    "publishers.pubmatic.com",
+    "purch.com",
+    "ranker-ads.com",
+    "rubiconproject.net",
+    "servedby-buysellads.com",
+    "buysellads.com",
+    "carbonads.com",
+    "carbonads.net",
+    "srv.buysellads.com",
+    "sharethis.com",
+    "ad.gt",
+    "adbrite.com",
+    "adbureau.net",
+    "adcolony.com",
+    "admob.com",
+    "adgear.com",
+    "adgebra.in",
+    "adgoi.com",
+    "adhese.com",
+    "adjust.com",
+    "adjs.net",
+    "admarvel.com",
+    "adocean.pl",
+    "adotmob.com",
+    "adpone.com",
+    "adroll.com",
+    "ads-twitter.com",
+    "ads.linkedin.com",
+    "ads.yahoo.com",
+    "advertserve.com",
+    "adsmoogle.org",
+    "adsnative.com",
+    "adspeed.net",
+    "adswizz.com",
+    "adtegrity.net",
+    "adtoma.com",
+    "adtrace.org",
+    "aniview.com",
+    "anyclip.com",
+    "apester.com",
+    "atdmt.com",
+    "audiencerate.com",
+    "betrad.com",
+    "brightcove-ads.net",
+    "brealtime.com",
+    "bttrack.com",
+    "buzzoola.com",
+    "c3tag.com",
+    "cdn.adsafeprotected.com",
+    "clickagy.com",
+    "collective-media.net",
+    "connatix.com",
+    "crwdcntrl.net",
+    "dianomi.com",
+    "distroscale.com",
+    "dotomi.com",
+    "dynamicyield.com",
+    "effectivemeasure.net",
+    "emediate.eu",
+    "eqads.com",
+    "exelator.com",
+    "eyeota.net",
+    "fastclick.net",
+    "flite.com",
+    "fout.jp",
+    "gemius.pl",
+    "gemius.com",
+    "genieessp.com",
+    "glam.com",
+    "gmads.net",
+    "gunggo.com",
+    "holisticpm.com",
+    "iasds01.com",
+    "ipredictive.com",
+    "jivox.com",
+    "jsrdn.com",
+    "justpremium.com",
+    "keywee.co",
+    "kontera.com",
+    "lfstmedia.com",
+    "lqm.io",
+    "lucidmedia.net",
+    "mediaforge.com",
+    "mediavine.com",
+    "medyanet.net",
+    "meetrics.com",
+    "mfadsrvr.com",
+    "monetize.me",
+    "mopub.com",
+    "nativo.com",
+    "nend.net",
+    "netshelter.net",
+    "newtention.net",
+    "oath.com",
+    "omnitagjs.com",
+    "onescreen.net",
+    "optimatic.com",
+    "orbsrv.com",
+    "outbrainsyndication.com",
+    "pagefair.com",
+    "perfectaudience.com",
+    "permutive.com",
+    "pixel.ad",
+    "plista.com",
+    "popmyads.com",
+    "primis.tech",
+    "prebid.org",
+    "proper.io",
+    "pulsepoint.com",
+    "quantumdex.io",
+    "reklamport.com",
+    "revive-adserver.net",
+    "rhsrv.net",
+    "rmtag.com",
+    "rtbsystem.com",
+    "sascdn.com",
+    "seznam-ads.cz",
+    "shareasale-analytics.com",
+    "skimlinks.com",
+    "skimresources.com",
+    "smilewanted.com",
+    "smartyads.com",
+    "snigelweb.com",
+    "spotible.com",
+    "steelhousemedia.com",
+    "stickyadstv.com",
+    "strossle.com",
+    "tapthislink.com",
+    "thebrighttag.com",
+    "tidaltv.com",
+    "toboads.com",
+    "tradedoubler.com",
+    "tradetracker.com",
+    "trafficstars.com",
+    "trc.taboola.com",
+    "trueffect.com",
+    "tvpixel.com",
+    "ucfunnel.com",
+    "unibots.in",
+    "valueclickmedia.com",
+    "videohub.tv",
+    "vidazoo.com",
+    "videoamp.com",
+    "vmg.host",
+    "vrtcal.com",
+    "webtraffic.se",
+    "widgetbucks.com",
+    "yengo.com",
+    "yieldbird.com",
+    "yieldoptimizer.com",
+    "yldbt.com",
+    "zergnet.com",
+    "zucks.net",
+    "applovin.com",
+    "unity3d-ads.com",
+    "unityads.unity3d.com",
+    "vungle.com",
+    "chartboost.com",
+    "ironsrc.com",
+    "supersonicads.com",
+    "fyber.com",
+    "startapp.com",
+    "mintegral.com",
+    "pangleglobal.com",
+    "byteoversea.com"
+   ],
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "stylesheet",
+    "font",
+    "object",
+    "websocket",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 2,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "popads.net",
+    "popcash.net",
+    "propellerads.com",
+    "onclickads.net",
+    "exoclick.com",
+    "exosrv.com",
+    "exdynsrv.com",
+    "juicyads.com",
+    "trafficjunky.net",
+    "adsterra.com",
+    "hilltopads.net",
+    "clickadu.com",
+    "adcash.com",
+    "ad-maven.com",
+    "admaven.com",
+    "adskeeper.com",
+    "popunderjs.com",
+    "pop-ads.com",
+    "popmyads.com",
+    "trafficstars.com",
+    "zeropark.com",
+    "clickaine.com",
+    "adxpansion.com",
+    "adsco.re",
+    "orbsrv.com",
+    "rhsrv.net",
+    "go.affec.tv",
+    "ero-advertising.com",
+    "eroadvertising.com",
+    "a-ads.com",
+    "monetag.com",
+    "richpush.co",
+    "pushhouse.io",
+    "notix.io",
+    "pushwoosh.com"
+   ],
+   "resourceTypes": [
+    "main_frame"
+   ]
+  }
+ },
+ {
+  "id": 3,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "google-analytics.com",
+    "stats.g.doubleclick.net",
+    "hotjar.com",
+    "hotjar.io",
+    "mouseflow.com",
+    "fullstory.com",
+    "crazyegg.com",
+    "luckyorange.com",
+    "inspectlet.com",
+    "clicktale.net",
+    "clicktale.com",
+    "mixpanel.com",
+    "segment.io",
+    "amplitude.com",
+    "heapanalytics.com",
+    "kissmetrics.com",
+    "nr-data.net",
+    "facebook.net",
+    "connect.facebook.net",
+    "pixel.facebook.com",
+    "analytics.twitter.com",
+    "analytics.tiktok.com",
+    "ads.tiktok.com",
+    "bat.bing.com",
+    "clarity.ms",
+    "snap.licdn.com",
+    "px.ads.linkedin.com",
+    "analytics.pinterest.com",
+    "ct.pinterest.com",
+    "sc-static.net",
+    "tr.snapchat.com",
+    "mc.yandex.ru",
+    "top-fwz1.mail.ru",
+    "counter.yadro.ru",
+    "liveinternet.ru",
+    "hit.gemius.pl",
+    "pingdom.net",
+    "appsflyer.com",
+    "kochava.com",
+    "singular.net",
+    "tenjin.io"
+   ],
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "ping",
+    "sub_frame",
+    "other"
+   ],
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 10,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||ads.",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 11,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adserver.",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 12,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adservice.",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 13,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adserv.",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 14,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adtech.",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 15,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adsystem.",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 16,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adimg.",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 17,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||adclick.",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 18,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||banners.",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 19,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/pagead/",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 20,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/adframe.",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 21,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/adserver/",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 22,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/ad-server/",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 23,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/adsbygoogle.js",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 24,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/prebid.js",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 25,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/prebid-",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 26,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/gpt.js",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 27,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/show_ads",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 28,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/ads/banner",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 29,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/banner/ad",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 30,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/advert.",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 31,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/adverts/",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 32,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/advertisement.",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 33,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/doubleclick/",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 34,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "&adunit=",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 35,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "?adunit=",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 36,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "&ad_type=",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 37,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/adx/",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 38,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/vast.xml",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 39,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "/vpaid",
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ }
+]

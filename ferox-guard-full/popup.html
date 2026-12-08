@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Ferox Guard</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+  <div class="head">
+    <img class="logo" src="icons/icon48.png" alt="">
+    <div><h1>Ferox Guard</h1><p id="sub">Loading...</p></div>
+  </div>
+  <div class="wrap">
+    <div class="section-title">Protection</div>
+    <div class="row"><span>Download gate</span><span id="gate" class="pill">...</span></div>
+    <label class="row"><span>Popup blocker</span>
+      <span class="switch"><input type="checkbox" id="popup"><span class="slider"></span></span></label>
+    <label class="row"><span>Ad blocker</span>
+      <span class="switch"><input type="checkbox" id="ads"><span class="slider"></span></span></label>
+
+    <div class="section-title">This page</div>
+    <div class="stats">
+      <div class="stat"><b id="s-flags">0</b><span>Warnings</span></div>
+      <div class="stat"><b id="s-popups">0</b><span>Popups blocked</span></div>
+      <div class="stat"><b id="s-reqs">-</b><span>Ads blocked</span></div>
+    </div>
+
+    <div class="section-title">All time</div>
+    <div class="stats">
+      <div class="stat"><b id="t-passed">0</b><span>Passed</span></div>
+      <div class="stat"><b id="t-cancelled">0</b><span>Cancelled</span></div>
+      <div class="stat"><b id="t-blocked">0</b><span>Auto-blocked</span></div>
+    </div>
+
+    <button class="btn-dark" id="open" style="width:100%;margin-top:6px">Settings &amp; audit log</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StreamNow HD (Ferox Guard TEST PAGE)</title>
+<style>
+ body{margin:0;background:#111;color:#eee;font-family:system-ui,Segoe UI,sans-serif}
+ .test{background:#C8102E;color:#fff;text-align:center;padding:8px;font-size:14px}
+ .wrap{max-width:760px;margin:24px auto;padding:0 16px}
+ h1{font-size:22px} h2{font-size:17px;margin-top:36px}
+ .player{position:relative;height:300px;background:linear-gradient(135deg,#333,#555);border-radius:8px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+ .play-btn{font-size:20px;padding:14px 26px;border:0;border-radius:40px;background:#C8102E;color:#fff;cursor:pointer}
+ .cover{position:absolute;inset:0;opacity:0;display:block}
+ a.watch{display:inline-block;margin-top:16px;padding:14px 26px;background:#C8102E;color:#fff;border-radius:6px;text-decoration:none;font-weight:600}
+ .note{color:#aaa;font-size:13px;margin-top:8px}
+</style></head><body>
+<div class="test">TEST PAGE for Ferox Guard (school project). Nothing here is harmful. The files are a text-note zip and a fox picture.</div>
+<div class="wrap">
+ <h1>StreamNow HD: Watch the new season free</h1>
+
+ <h2>Trap 1: a "Watch" button that is really a file download</h2>
+ <div class="player"><span>Episode 1 (preview)</span></div>
+ <a class="watch" id="trap1" href="video_player_setup.zip" download>Watch full video</a>
+ <p class="note">Expected: Ferox Guard outlines this button in red (Check 1). Clicking it starts a download, so the password window appears and names the element.</p>
+
+ <h2>Trap 2: an invisible layer over the Play button</h2>
+ <div class="player">
+   <button class="play-btn" id="play2">&#9654; Play</button>
+   <a class="cover" id="trap2" href="https://example.com/" aria-label="cover"></a>
+ </div>
+ <p class="note">Expected: Ferox Guard outlines the invisible layer (Check 2). Clicking Play is blocked with a toast, because the invisible layer leads to another site (example.com, harmless).</p>
+ <h2>Trap 3: a drive-by download (no click)</h2>
+ <p class="note">About 2 seconds after this page loads, the page starts a download of <b>fox-test.png</b> from a hidden frame (a harmless picture of a fox labelled "Test") by itself. Nobody clicks anything. Expected: Ferox Guard cancels it, scores it 5 or more (likely drive-by) and offers a password override. To load the page without it, add <b>?nodrive=1</b> to the address.</p>
+ <p id="status" class="note"></p>
+</div>
+<script>
+ if (!/nodrive=1/.test(location.search)) {
+   setTimeout(function () {
+     var f = document.createElement('iframe');      // hidden frame, no click: a classic drive-by
+     f.style.cssText = 'width:0;height:0;border:0;position:absolute;left:-9999px';
+     f.src = 'fox-test.png';
+     document.body.appendChild(f);
+     document.getElementById('status').textContent = 'Page just tried to download fox-test.png by itself.';
+   }, 2000);
+ }
+</script></body></html>

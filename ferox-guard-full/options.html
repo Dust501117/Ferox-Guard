@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Ferox Guard settings</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body class="options">
+  <div class="head">
+    <img class="logo" src="icons/icon48.png" alt="">
+    <div><h1>Ferox Guard</h1><p>Settings, audit log and test results</p></div>
+  </div>
+  <div class="wrap">
+
+    <div class="card">
+      <h2>1. Your password</h2>
+      <p class="muted" id="pw-note"></p>
+      <div style="height:8px"></div>
+      <label class="field" id="old-wrap">Current password<input type="password" id="pw-old" autocomplete="off"></label>
+      <label class="field">New password or 4-digit PIN<input type="password" id="pw-new" autocomplete="new-password"></label>
+      <label class="field">Type the new password again<input type="password" id="pw-new2" autocomplete="new-password"></label>
+      <button class="btn-red" id="pw-save">Save password</button>
+      <div class="msg" id="pw-msg"></div>
+      <p class="muted" style="margin-top:8px">Tip: a password manager such as Bitwarden can create and remember a strong password. Only a salted hash is stored here, never the password itself. If you forget it, remove and reinstall the extension.</p>
+    </div>
+
+    <div class="card">
+      <h2>2. Test settings</h2>
+      <label class="field">Scenario label (copied into every audit record, handy for the Q5 test runs)
+        <input type="text" id="scenario" placeholder="e.g. drive-by: meta refresh, run 1"></label>
+      <label class="field">Blocked sites, one per line (these are always cancelled with no override)
+        <textarea id="blocklist" rows="4" placeholder="bad-example.test"></textarea></label>
+      <label class="field">VirusTotal API key (optional; free at virustotal.com, under your profile). Ferox Guard will send the website name, never the file, to VirusTotal.
+        <input type="password" id="vtkey" autocomplete="off" placeholder="Paste your key here"></label>
+      <button class="btn-dark" id="save-settings">Save settings</button>
+      <div class="msg" id="set-msg"></div>
+    </div>
+
+    <div class="card">
+      <h2>3. Results so far (from the audit log)</h2>
+      <p class="muted">Counts come from the extension's own log. The real interception rate also needs the Sysmon join from Q3 and Q5.</p>
+      <div style="height:8px"></div>
+      <div class="scroll"><table id="summary"></table></div>
+    </div>
+
+    <div class="card">
+      <h2>4. Audit log (latest 100)</h2>
+      <div class="actions">
+        <button class="btn-red" id="export">Export JSON</button>
+        <button class="btn-dark" id="verify">Verify log</button>
+        <span class="muted" id="count"></span>
+      </div>
+      <div class="msg" id="verify-msg" style="white-space:pre-wrap"></div>
+      <div style="height:8px"></div>
+      <div class="scroll"><table id="log"></table></div>
+    </div>
+
+    <p class="muted">Limits to remember: Incognito windows, blob: and data: downloads, and File System Access saves can bypass the gate. The extension cannot log its own removal, so use Sysmon (Q3) to find gaps.</p>
+  </div>
+  <script src="chainverify.js"></script>
+<script src="options.js"></script>
+</body>
+</html>
