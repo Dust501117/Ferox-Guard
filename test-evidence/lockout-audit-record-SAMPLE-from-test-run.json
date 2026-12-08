@@ -1,0 +1,30 @@
+[
+  {
+    "action": "prompt",
+    "attempts": 5,
+    "deceptive": false,
+    "decision": "lockout_cancel",
+    "download_id": 1,
+    "event_id": "c713f65f-42a8-453a-b9ea-2e46b8ae2a82",
+    "filename": "t.pdf",
+    "final_host": "127.0.0.1",
+    "final_state": "interrupted",
+    "host": "127.0.0.1",
+    "mime": "application/pdf",
+    "pass_time": null,
+    "q1_class": "likely_user_initiated",
+    "q1_indicators": [],
+    "q1_score": 0,
+    "q4_indicators": [
+      "reputation_unavailable"
+    ],
+    "q4_points": 0,
+    "q4_risk": "low",
+    "refetch": true,
+    "reputation": "unavailable",
+    "scenario": "",
+    "timestamp_utc": "2026-11-18T16:51:28.787Z",
+    "url_hash": "4508ccdc0abed9f89c3429f187cccd9d7194cb6be16dc4d68af6c1f6b0230d17",
+    "vt_issue": ""
+  }
+]

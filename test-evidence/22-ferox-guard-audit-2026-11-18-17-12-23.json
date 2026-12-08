@@ -1,0 +1,181 @@
+{
+  "exported_utc": "2026-11-18T17:12:23.568Z",
+  "audit": [
+    {
+      "action": "blocked",
+      "attempts": 0,
+      "deceptive": false,
+      "decision": "cancel",
+      "download_id": 43,
+      "event_id": "4e27a302-7e22-43a2-adcb-a94d054a00b6",
+      "filename": "CSIS4385_001-Schmidt-FL26.docx.pdf",
+      "final_host": "doc-04-0s-docstext.googleusercontent.com",
+      "final_state": "interrupted",
+      "host": "docs.google.com",
+      "mime": "application/pdf",
+      "pass_time": null,
+      "q1_class": "likely_drive_by",
+      "q1_indicators": [
+        "no_gesture",
+        "auto_redirect",
+        "hidden_origin",
+        "cross_domain"
+      ],
+      "q1_score": 8,
+      "q4_indicators": [],
+      "q4_points": 0,
+      "q4_risk": "low",
+      "reason": "user_cancelled",
+      "refetch": true,
+      "reputation": "clean",
+      "scenario": "",
+      "timestamp_utc": "2026-11-18T17:10:15.427Z",
+      "url_hash": "8a2f838e84d1ce5f787baa50959471d68d0a9f5d15009207cbb5c010329f8ef9",
+      "vt_issue": ""
+    },
+    {
+      "action": "blocked",
+      "attempts": 5,
+      "deceptive": false,
+      "decision": "lockout_cancel",
+      "download_id": 44,
+      "event_id": "bce201f0-64d8-490d-9174-651db1832f97",
+      "filename": "CSIS4385_001-Schmidt-FL26.docx",
+      "final_host": "doc-04-0s-docstext.googleusercontent.com",
+      "final_state": "interrupted",
+      "host": "docs.google.com",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pass_time": null,
+      "q1_class": "likely_drive_by",
+      "q1_indicators": [
+        "no_gesture",
+        "auto_redirect",
+        "hidden_origin",
+        "cross_domain"
+      ],
+      "q1_score": 8,
+      "q4_indicators": [],
+      "q4_points": 0,
+      "q4_risk": "low",
+      "refetch": true,
+      "reputation": "clean",
+      "scenario": "",
+      "timestamp_utc": "2026-11-18T17:10:29.685Z",
+      "url_hash": "8a2f838e84d1ce5f787baa50959471d68d0a9f5d15009207cbb5c010329f8ef9",
+      "vt_issue": ""
+    },
+    {
+      "action": "blocked",
+      "attempts": 1,
+      "deceptive": false,
+      "decision": "override_pass",
+      "download_id": 45,
+      "event_id": "0d6e5a86-dafb-4af1-ab07-8ba3086a057e",
+      "filename": "CSIS4385_001-Schmidt-FL26.docx.pdf",
+      "final_host": "doc-04-0s-docstext.googleusercontent.com",
+      "final_state": "interrupted",
+      "host": "docs.google.com",
+      "mime": "application/pdf",
+      "pass_time": "2026-11-18T17:10:49.660Z",
+      "q1_class": "likely_drive_by",
+      "q1_indicators": [
+        "no_gesture",
+        "auto_redirect",
+        "hidden_origin",
+        "cross_domain"
+      ],
+      "q1_score": 8,
+      "q4_indicators": [],
+      "q4_points": 0,
+      "q4_risk": "low",
+      "refetch": true,
+      "reputation": "clean",
+      "restart_id": 46,
+      "restart_state": "complete",
+      "scenario": "",
+      "timestamp_utc": "2026-11-18T17:10:42.961Z",
+      "url_hash": "8a2f838e84d1ce5f787baa50959471d68d0a9f5d15009207cbb5c010329f8ef9",
+      "vt_issue": ""
+    },
+    {
+      "action": "blocked",
+      "attempts": 0,
+      "deceptive": false,
+      "decision": "cancel",
+      "download_id": 47,
+      "event_id": "4ffc4e85-f2eb-4bf5-882f-097f9374034f",
+      "filename": "CSIS4385_001-Schmidt-FL26.docx.epub",
+      "final_host": "doc-04-0s-docstext.googleusercontent.com",
+      "final_state": "interrupted",
+      "host": "docs.google.com",
+      "mime": "application/epub+zip",
+      "pass_time": null,
+      "q1_class": "likely_drive_by",
+      "q1_indicators": [
+        "no_gesture",
+        "auto_redirect",
+        "hidden_origin",
+        "cross_domain"
+      ],
+      "q1_score": 8,
+      "q4_indicators": [],
+      "q4_points": 0,
+      "q4_risk": "low",
+      "reason": "user_cancelled",
+      "refetch": true,
+      "reputation": "clean",
+      "scenario": "",
+      "timestamp_utc": "2026-11-18T17:10:55.642Z",
+      "url_hash": "8a2f838e84d1ce5f787baa50959471d68d0a9f5d15009207cbb5c010329f8ef9",
+      "vt_issue": ""
+    },
+    {
+      "action": "prompt",
+      "attempts": 0,
+      "deceptive": false,
+      "decision": "cancel",
+      "download_id": 48,
+      "event_id": "7b8daff5-2e1e-4117-997d-3d41780e63eb",
+      "filename": "d26adfbc-b2e5-4b2c-81cb-79106c1b7b91",
+      "final_host": "adblock.turtlecute.org",
+      "final_state": "interrupted",
+      "host": "adblock.turtlecute.org",
+      "mime": "image/png",
+      "pass_time": null,
+      "q1_class": "likely_user_initiated",
+      "q1_indicators": [
+        "unrelated_referrer"
+      ],
+      "q1_score": 1,
+      "q4_indicators": [],
+      "q4_points": 0,
+      "q4_risk": "low",
+      "reason": "user_cancelled",
+      "refetch": false,
+      "reputation": "clean",
+      "scenario": "",
+      "timestamp_utc": "2026-11-18T17:11:09.188Z",
+      "url_hash": "76423094fa41fa0cbecdda14bcc383965137f0564e6da2bbdeb30a51969fa867",
+      "vt_issue": ""
+    }
+  ],
+  "heartbeats": [
+    {
+      "reason": "worker_start",
+      "timestamp_utc": "2026-11-18T17:09:12.763Z"
+    },
+    {
+      "reason": "worker_start",
+      "timestamp_utc": "2026-11-18T17:12:13.009Z"
+    }
+  ],
+  "stats": {
+    "blocked": 4,
+    "cancelled": 4,
+    "overrides": 1,
+    "paused": 1
+  },
+  "settings": {
+    "scenario": ""
+  }
+}
